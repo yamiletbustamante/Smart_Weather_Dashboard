@@ -125,7 +125,7 @@ El diseño incorpora transiciones suaves, paneles translúcidos de estilo glassm
 2. Escribe el nombre de una localidad en el buscador.
 3. Selecciona una sugerencia o presiona Enter para realizar la consulta.
 4. Explora el clima actual, los pronósticos y las estadísticas meteorológicas.
-5. Cambia las unidades de temperatura o guarda tus localidades favoritas.
+5. Cambia las unidades de temperatura y vuelve a consultar localidades desde el historial de búsqueda.
 6. Utiliza el botón de ubicación para consultar el clima de tu entorno, si deseas conceder permiso.
 
 El botón de ayuda permite volver a consultar las instrucciones en cualquier momento.
@@ -171,7 +171,7 @@ Smart_Weather_Dashboard/
 ---
 
 
-Las capturas de pantalla corresponden a los recursos de documentación que se añadirán al repositorio.
+Las capturas de pantalla incluidas en el repositorio documentan la interfaz y las principales funcionalidades de la versión 9 de Smart Weather Dashboard.
 
 ---
 
