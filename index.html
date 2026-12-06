@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Smart Weather Dashboard</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=9" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -22,9 +22,9 @@
         <div class="loader-dot"></div>
     </div>
 
-    <!-- CITY BACKGROUND PHOTO -->
+    <!-- Fondo meteorológico local -->
     <div class="city-bg" id="cityBg">
-        <div class="city-bg-img" id="cityBgImg"></div>
+        <div class="city-bg-img" id="cityBgImg" aria-hidden="true"><div class="sky-orb"></div><div class="sky-cloud cloud-back"></div><div class="sky-cloud cloud-front"></div><div class="sky-particles"></div><div class="sky-rain-near"></div><div class="sky-mist mist-one"></div><div class="sky-mist mist-two"></div><div class="sky-flash"></div></div>
         <div class="city-bg-tint"></div>
     </div>
 
@@ -34,13 +34,13 @@
         <!-- Search -->
         <div class="search-wrap" id="searchWrap">
             <div class="search-bar" id="searchBar">
-                <svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <button type="button" id="searchBtn" class="search-submit" aria-label="Buscar ciudad"><svg class="s-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <circle cx="11" cy="11" r="8" />
                     <path d="M21 21l-4.35-4.35" />
-                </svg>
+                </svg></button>
                 <input id="cityInput" class="s-input" type="text" placeholder="Buscar ciudad…" autocomplete="off"
-                    spellcheck="false" />
-                <button class="s-geo" id="geoBtn" title="Usar mi ubicación">
+                    spellcheck="false" aria-label="Buscar ciudad" aria-controls="suggestionsBox" aria-autocomplete="list" />
+                <button type="button" class="s-geo help-btn" id="helpBtn" aria-label="Cómo usar la aplicación" title="Ayuda">?</button><button class="s-geo" id="geoBtn" title="Usar mi ubicación">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <circle cx="12" cy="12" r="3" />
                         <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
@@ -64,6 +64,7 @@
                 <span id="errorText">Ciudad no encontrada</span>
             </div>
         </div>
+
 
         <!-- Weather Info Row -->
         <div class="hero-info" id="heroInfo">
@@ -169,7 +170,7 @@
                             <circle cx="12" cy="12" r="4" />
                         </svg>
                         <span class="s-lbl">Índice UV</span>
-                        <span class="s-val" id="stUV">-- de 10</span>
+                        <span class="s-val" id="stUV">--</span>
                     </div>
                     <div class="s-item">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="s-svg">
@@ -281,7 +282,17 @@
     <!-- Toast de confirmación -->
     <div class="toast" id="toast"></div>
 
-    <script src="script.js"></script>
+    <dialog id="welcomeDialog" class="welcome-dialog" aria-labelledby="welcomeTitle">
+  <div class="welcome-top"><span class="welcome-kicker">SMART WEATHER</span><button id="closeWelcome" type="button" aria-label="Cerrar ayuda">×</button></div>
+  <h2 id="welcomeTitle">Bienvenido a Smart Weather</h2><p>Explora el clima de cualquier lugar del mundo.</p>
+  <div class="welcome-step"><b>01</b><div><strong>Busca una ciudad</strong><p>Escribe su nombre y elige una sugerencia o presiona Enter.</p></div></div>
+  <div class="welcome-step"><b>02</b><div><strong>Usa tu ubicación</strong><p>Presiona el botón de ubicación y concede permiso si lo deseas.</p></div></div>
+  <div class="welcome-step"><b>03</b><div><strong>Planifica tu día</strong><p>Consulta los pronósticos, cambia las unidades y guarda tus ciudades favoritas.</p></div></div>
+  <div class="welcome-step"><b>04</b><div><strong>Disfruta del cielo dinámico</strong><p>El fondo se adapta al clima y a la hora local de la ciudad.</p></div></div>
+  <button id="startWelcome" type="button">Comenzar</button>
+  <small>Puedes volver a estas instrucciones con el botón de ayuda (?).</small>
+</dialog>
+<script src="script.js?v=9"></script>
 </body>
 
 </html>
