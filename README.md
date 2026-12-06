@@ -13,11 +13,16 @@ Aplicación web moderna, responsive y de pantalla completa con información mete
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)]()
 [![Version](https://img.shields.io/badge/Versión-9.0-2563eb?style=for-the-badge)]()
 
+
 ### Demo en línea
 
-**https://smart-weather-dashboard-plum.vercel.app/**
+[**Acceder a Smart Weather Dashboard**](https://smart-weather-dashboard-plum.vercel.app/)
 
-*Actualización a la versión 9 pendiente de despliegue.*
+**Versión actual:** 2.0
+
+**Estado:** Disponible en producción.
+
+La aplicación se encuentra desplegada en Vercel y está disponible para su consulta desde cualquier navegador, sin necesidad de instalación.
 
 </div>
 
