@@ -162,10 +162,10 @@ Smart_Weather_Dashboard/
 ├── style.css
 ├── script.js
 ├── README.md
-├── dashboard.png
-├── dashboard-rain.png
-├── hourly-panel.png
-└── daily-panel.png
+├── v9-welcome.png
+├── v9-dashboard.png
+├── v9-hourly.png
+└── v9-daily.png
 ```
 
 ---
@@ -207,17 +207,17 @@ Para el despliegue, configura `OPENWEATHER_API_KEY` en las variables de entorno 
 
 ### Dashboard principal
 
-Interfaz meteorológica con fondos dinámicos y animaciones que se adaptan a las condiciones climáticas en tiempo real.
+Interfaz meteorológica con fondos dinámicos y animaciones que se adaptan a las condiciones climáticas.
 
-<img src="dashboard-rain.png" width="100%" alt="Dashboard con lluvia animada">
+<img src="./v9-dashboard.png" width="100%" alt="Dashboard principal">
 
 ---
 
 ### Bienvenida y guía de uso
 
-Ventana introductoria que facilita la navegación y explica las principales funcionalidades de la aplicación.
+Ventana introductoria que explica las principales funcionalidades de la aplicación.
 
-<img src="dashboard.png" width="100%" alt="Ventana de bienvenida">
+<img src="./v9-welcome.png" width="100%" alt="Ventana de bienvenida">
 
 ---
 
@@ -227,7 +227,7 @@ Consulta detallada del pronóstico meteorológico por horas y de los próximos s
 
 | Pronóstico por horas | Pronóstico de 7 días |
 | --- | --- |
-| <img src="hourly-panel.png" width="100%"> | <img src="daily-panel.png" width="100%"> |
+| <img src="./v9-hourly.png" width="100%"> | <img src="./v9-daily.png" width="100%"> |
 
 ---
 
